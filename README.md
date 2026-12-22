@@ -1,14 +1,19 @@
 # monodict.koplugin
-KOReader plugin for reading Japanese. Look up words in your JP-JP dictionaries, step through the page word by word with a bottom bar, and use the same ◀ ▶ arrows inside the dictionary window to move through a definition and quickly look up any word in your JP-EN dictionaries. Works with horizontal and vertical text.
-What it does
 
-## Monolingual first. 
-Looking up a Japanese word in the book uses the JP-JP dictionaries you chose.
-JP-EN from inside the definition. Words you look up from an open dictionary window use your JP-EN dictionaries. The Mandarin window stays open underneath, so closing the JP-EN window puts you right back.
-Word bar. In Japanese books, the status bar is replaced by a bar with a long ◀ , a dictionary button in the middle and a long ▶ . The current word is highlighted, ▶ moves to the next word, and dictionary looks it up.
-Word-by-word reading inside definitions. The dictionary window gets the same ◀ 辞書 ▶ row, so you can step through a definition, find a word you don't know, and look it up in JP-EN.
-Horizontal and vertical text. The bar follows the reading direction in vertical books (see Vertical text).
-Japanese books only. English, Chinese and Korean books are left alone and use KOReader's normal dictionaries.
+A [KOReader](https://github.com/koreader/koreader) plugin for reading Japanese. Look up words in your JP-JP (国語) dictionaries, step through the page word by word with a bottom bar, and use the same ◀ ▶ arrows inside the dictionary window to move through a definition and quickly look up any word in your JP-EN dictionaries. Works with horizontal and vertical text.
+
+<img src="wordbar.jpg" width="400" alt="A JMdict entry open on top of a JP-JP dictionary window, with the ◀ 辞書 ▶ row at the bottom">
+
+<video src="https://github.com/user-attachments/assets/6b563f27-b75f-42f6-9429-7f558818b566" width="400" controls></video>
+
+## What it does
+
+- **Monolingual first.** Looking up a Japanese word in the book uses the JP-JP (国語) dictionaries you chose.
+- **JP-EN from inside the definition.** Words you look up from an open dictionary window use your JP-EN dictionaries. The JP-JP window stays open underneath, so closing the JP-EN window puts you right back.
+- **Word bar.** In Japanese books the status bar is replaced by a bar with a long **◀**, a **辞書** button in the middle and a long **▶**. The current word is highlighted, **▶** moves to the next word, and **辞書** looks it up.
+- **Word-by-word reading inside definitions.** The dictionary window gets the same **◀ 辞書 ▶** row, so you can step through a definition, find a word you don't know, and look it up in JP-EN.
+- **Horizontal and vertical text.** The bar follows the reading direction in vertical books (see [Vertical text](#vertical-text)).
+- **Japanese books only.** English, Chinese and Korean books are left alone and use KOReader's normal dictionaries.
 
 ## Using it
 
@@ -25,8 +30,6 @@ Japanese books only. English, Chinese and Korean books are left alone and use KO
 | Dictionary window | Close button | Closes only the top window; tapping outside the window does nothing |
 
 KOReader's own long-press on **Close** still closes every open window at once.
-
-<img src="wordbar.jpg" width="400" alt="The word bar in a Japanese book">
 
 ## Install
 
@@ -83,9 +86,7 @@ Japanese has no spaces, so the word bar takes the **longest match** from your se
 
 ## Status
 
-Tested on desktop builds of KOReader 2026.07.1 and 2026.03 with small test books and dictionaries. It has **not** yet been tested on e-readers or on the tategumi fork, so expect rough edges there. If something breaks, please open an issue and include the error from `koreader/crash.log`, and `koreader/monodict-timing.txt` if the problem is slow opening.
-
-<video src="https://github.com/user-attachments/assets/6b563f27-b75f-42f6-9429-7f558818b566" width="400" controls></video>
+Tested on desktop builds of KOReader 2026.07.1 and 2026.03, and on a Kindle with horizontal Japanese text. It has **not** yet been tested with vertical text on the tategumi fork, so expect rough edges there. If something breaks, please open an issue and include the error from `koreader/crash.log`, and `koreader/monodict-timing.txt` if the problem is slow opening.
 
 ## Files
 
@@ -97,6 +98,9 @@ Tested on desktop builds of KOReader 2026.07.1 and 2026.03 with small test books
 | `segment.lua` | Splitting Japanese text into words using dictionary indexes |
 | `_meta.lua` | Plugin name and description |
 
+## Credits
+
+The screenshot and video show text from 羅生門 by Akutagawa Ryunosuke (public domain) 
 ## License
 
 See the [LICENSE](LICENSE) file.
