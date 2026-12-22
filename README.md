@@ -26,6 +26,8 @@ Japanese books only. English, Chinese and Korean books are left alone and use KO
 
 KOReader's own long-press on **Close** still closes every open window at once.
 
+<img src="wordbar.jpg" width="400" alt="The word bar in a Japanese book">
+
 ## Install
 
 1. Download `monodict.koplugin.zip` from the [Releases](../../releases) page and unzip it.
