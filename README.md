@@ -2,12 +2,14 @@
 KOReader plugin for reading Japanese. Look up words in your JP-JP dictionaries, step through the page word by word with a bottom bar, and use the same ◀ ▶ arrows inside the dictionary window to move through a definition and quickly look up any word in your JP-EN dictionaries. Works with horizontal and vertical text.
 What it does
 
-Monolingual first. Looking up a Japanese word in the book uses the JP-JP dictionaries you chose.
+## Monolingual first. 
+Looking up a Japanese word in the book uses the JP-JP dictionaries you chose.
 JP-EN from inside the definition. Words you look up from an open dictionary window use your JP-EN dictionaries. The Mandarin window stays open underneath, so closing the JP-EN window puts you right back.
 Word bar. In Japanese books, the status bar is replaced by a bar with a long ◀ , a dictionary button in the middle and a long ▶ . The current word is highlighted, ▶ moves to the next word, and dictionary looks it up.
 Word-by-word reading inside definitions. The dictionary window gets the same ◀ 辞書 ▶ row, so you can step through a definition, find a word you don't know, and look it up in JP-EN.
 Horizontal and vertical text. The bar follows the reading direction in vertical books (see Vertical text).
 Japanese books only. English, Chinese and Korean books are left alone and use KOReader's normal dictionaries.
+
 ## Using it
 
 | Where | Action | What happens |
