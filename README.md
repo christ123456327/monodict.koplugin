@@ -85,6 +85,8 @@ Japanese has no spaces, so the word bar takes the **longest match** from your se
 
 Tested on desktop builds of KOReader 2026.07.1 and 2026.03 with small test books and dictionaries. It has **not** yet been tested on e-readers or on the tategumi fork, so expect rough edges there. If something breaks, please open an issue and include the error from `koreader/crash.log`, and `koreader/monodict-timing.txt` if the problem is slow opening.
 
+<video src="https://github.com/user-attachments/assets/6b563f27-b75f-42f6-9429-7f558818b566" width="400" controls></video>
+
 ## Files
 
 | File | Purpose |
