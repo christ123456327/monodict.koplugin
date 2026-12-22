@@ -4,7 +4,8 @@ A [KOReader](https://github.com/koreader/koreader) plugin for reading Japanese. 
 
 <img src="wordbar.jpg" width="400" alt="A JMdict entry open on top of a JP-JP dictionary window, with the ◀ 辞書 ▶ row at the bottom">
 
-<video src="https://github.com/user-attachments/assets/6b563f27-b75f-42f6-9429-7f558818b566" width="400" controls></video>
+
+https://github.com/user-attachments/assets/6b563f27-b75f-42f6-9429-7f558818b566](https://private-user-images.githubusercontent.com/282882870/752409274-52bc5e1d-dfa5-4c57-b7ef-34178135f050.mp4?jwt=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJnaXRodWIuY29tIiwiYXVkIjoicmF3LmdpdGh1YnVzZXJjb250ZW50LmNvbSIsImtleSI6ImtleTUiLCJleHAiOjE3OTc5MDU1MDIsIm5iZiI6MTc5NzkwNTIwMiwicGF0aCI6Ii8yODI4ODI4NzAvNzUyNDA5Mjc0LTUyYmM1ZTFkLWRmYTUtNGM1Ny1iN2VmLTM0MTc4MTM1ZjA1MC5tcDQ_WC1BbXotQWxnb3JpdGhtPUFXUzQtSE1BQy1TSEEyNTYmWC1BbXotQ3JlZGVudGlhbD1BS0lBVkNPRFlMU0E1M1BRSzRaQSUyRjIwMjYxMjIyJTJGdXMtZWFzdC0xJTJGczMlMkZhd3M0X3JlcXVlc3QmWC1BbXotRGF0ZT0yMDI2MTIyMlQwMjA2NDJaJlgtQW16LUV4cGlyZXM9MzAwJlgtQW16LVNpZ25hdHVyZT03Mjk1M2EzM2U1MGFkMzgzYzdmY2ZkMmQwZmJkOTJjZDI4NDM1NTljZDNiM2UyMGMxYWEyNWMyZDhlYTJjOWZiJlgtQW16LVNpZ25lZEhlYWRlcnM9aG9zdCZyZXNwb25zZS1jb250ZW50LXR5cGU9dmlkZW8lMkZtcDQifQ.owrGECdxidKVZzXbJiwkxUFU1e7PmNfjTBay1GlOq28
 
 ## What it does
 
